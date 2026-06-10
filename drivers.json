@@ -1,6 +1,10 @@
 {
-  "Ricoh_IM_C3000": {
-    "DriverName": "RICOH IM C3000 PCL 6",
-    "DriverFile": "Ricoh_IM_C3000.zip"
+  "Ricoh_IM_C2010": {
+    "DriverName": "RICOH IM C2010 PCL 6",
+    "DriverFile": "Ricoh_C2010_C2510.zip"
+  },
+  "Ricoh_IM_C2510": {
+    "DriverName": "RICOH IM C2510 PCL 6",
+    "DriverFile": "Ricoh_C2010_C2510.zip"
   }
 }
