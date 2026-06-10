@@ -9,22 +9,31 @@
   },
   "Ricoh_IM_C3000": {
     "DriverName": "RICOH IM C3000 PCL 6",
-    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip"
+    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip",
+    "INFFile": "MPC3000_.inf"
   },
+
   "Ricoh_IM_C3500": {
     "DriverName": "RICOH IM C3500 PCL 6",
-    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip"
+    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip",
+    "INFFile": "MPC3000_.inf"
   },
+
   "Ricoh_IM_C4500": {
     "DriverName": "RICOH IM C4500 PCL 6",
-    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip"
+    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip",
+    "INFFile": "MPC4500_.inf"
   },
+
   "Ricoh_IM_C5500": {
     "DriverName": "RICOH IM C5500 PCL 6",
-    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip"
+    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip",
+    "INFFile": "MPC4500_.inf"
   },
+
   "Ricoh_IM_C6000": {
     "DriverName": "RICOH IM C6000 PCL 6",
-    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip"
+    "DriverFile": "Ricoh_C3000_C3500_C4500_C5500_C6000.zip",
+    "INFFile": "MPC4500_.inf"
   }
 }
