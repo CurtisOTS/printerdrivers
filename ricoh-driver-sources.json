@@ -1,0 +1,92 @@
+{
+  "Ricoh_IM_C300": {
+    "DriverName": "RICOH IM C300 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MPC300__.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_2500": {
+    "DriverName": "RICOH IM 2500 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_3000": {
+    "DriverName": "RICOH IM 3000 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_3500": {
+    "DriverName": "RICOH IM 3500 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_4000": {
+    "DriverName": "RICOH IM 4000 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_5000": {
+    "DriverName": "RICOH IM 5000 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_6000": {
+    "DriverName": "RICOH IM 6000 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345330/V3200/z05707L19.exe",
+    "INFFile": "MP_2500_.inf",
+    "SHA256": "98d75adbef4b6bdf860f524733be7720edb02b6c4af5bd41d0b6395964675cf8"
+  },
+  "Ricoh_IM_C3010": {
+    "DriverName": "RICOH IM C3010 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346134/V1700/z07161L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "9cab0fa7e4f0dccd6891c9eea605206701b42872d5779942cc69c92270f1033b"
+  },
+  "Ricoh_IM_C3510": {
+    "DriverName": "RICOH IM C3510 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346134/V1700/z07161L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "9cab0fa7e4f0dccd6891c9eea605206701b42872d5779942cc69c92270f1033b"
+  },
+  "Ricoh_IM_C4510": {
+    "DriverName": "RICOH IM C4510 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346138/V1700/z07182L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "cd11cf2f1edf97b044f58ef8e755e8e69875da24c480557eb555a5a0b4406981"
+  },
+  "Ricoh_IM_C5510": {
+    "DriverName": "RICOH IM C5510 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346138/V1700/z07182L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "cd11cf2f1edf97b044f58ef8e755e8e69875da24c480557eb555a5a0b4406981"
+  },
+  "Ricoh_IM_C6010": {
+    "DriverName": "RICOH IM C6010 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346138/V1700/z07182L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "cd11cf2f1edf97b044f58ef8e755e8e69875da24c480557eb555a5a0b4406981"
+  },
+  "Ricoh_IM_C401F": {
+    "DriverName": "RICOH IM C401F PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001346/0001346304/V1300/z07423L23.exe",
+    "INFFile": "oemsetup.inf",
+    "SHA256": "6881f49654502cd5cc175e33ba27a6c84e86ffdb385eb57a743a8eb616fce498"
+  },
+  "Ricoh_IM_CW2200": {
+    "DriverName": "RICOH IM CW2200 PS",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001345/0001345297/V3100/z05582Lc.exe",
+    "INFFile": "MPCW2200.inf",
+    "SHA256": "42f43dbab64a53cceaa22d8591d2027ffb23729a54283a1421d66000c012cba2"
+  },
+  "Ricoh_MP_C3004": {
+    "DriverName": "RICOH MP C3004 PCL 6",
+    "DriverURL": "https://support.ricoh.com/bb/pub_e/dr_ut_e/0001343/0001343373/V3200/z06688L16.exe",
+    "INFFile": "MPC3004_.inf",
+    "SHA256": "623e04fe7ba0c153ed4275e7249f1ce6c6956e3e341181c0849de949485dd09d"
+  }
+}
